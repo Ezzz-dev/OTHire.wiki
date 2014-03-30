@@ -3,15 +3,19 @@ Compiling OTHire on Debian 7
 Start by getting your dependencies:
 
 ``sudo apt-get -y install autoconf build-essential pkg-config libboost-dev libgmp3-dev libxml2-dev liblua5.1-0-dev libmysqlclient-dev libcrypto++-dev ccache libboost-filesystem-dev libboost-regex-dev libboost-system-dev libboost-thread-dev libssl-dev lua5.1 liblua5.1-sql-mysql-dev libncurses5-dev git``
+
 Then lets clone this repository:
 
 ``git clone https://github.com/TwistedScorpio/OTHire``
+
 Now go to the source location:
 
 ``cd source``
+
 Lets generate out build files:
 
 ``sh autogen.sh``
+
 Lets configure our build:
 
 ``./configure --enable-mysql --enable-server-diag``
