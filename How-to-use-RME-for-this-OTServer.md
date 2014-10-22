@@ -1,8 +1,7 @@
 ### How to use Remere's Map Editor in this OTServ
 
-1. Download the following .rar containing clients.xml & items.otb (**Do not use the OTB in your data pack**) https://anonfiles.com/file/b67a70eac4cf47186709384a5c3c01f9
-2. Replace clients.xml in your RME folder with the one in the compressed package.
-3. Place items.otb in the corresponding folder.
-4. Open your map or create a new one.
-5. Go to Map -> Properties -> Map Version -> Select 0.6.0, then Client Version -> 7.60
-6. Save
+1. Download the following .rar containing clients.xml & items.otb (**Do not use the OTB in your data pack**) http://otland.net/attachments/rme_data-zip.27257/
+2. Opens your data folder inside RME folder and replace the files, both clients.xml and anything inside 760 folder.
+3. Open your map or create a new one.
+4. Go to Map -> Properties -> Map Version -> Select 0.6.0, then Client Version -> 7.60
+5. Save
