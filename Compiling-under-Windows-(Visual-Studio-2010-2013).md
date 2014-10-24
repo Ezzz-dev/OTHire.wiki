@@ -16,12 +16,14 @@
 * set 'Location' for your project _(It's "D:\projects" for me)_
 * leave 'Solution name' same as 'Name' _("server")_
 * 'Create directory' for solution should be checked
-* Adding files
+
+2. Adding files
 
 * go to 'Location\Name\Solution name' of your project _(D:\projects\server\server)_, and copy there all content of [trunk/src/][1]
 * in Solution Explorer right click on Header Files -&gt; Add -&gt; Existing item..., right click on Sort by -&gt; Type, select all header files (.h extension), don't forget about the msvc.h and workarounds.h (from 'compiler' folder)
 * in Solution Explorer right click on Source Files -&gt; Add -&gt; Existing Item..., select all source files (.cpp extension)
-* Setting project up
+
+3. Setting project up
 
 * go to (in menubar) Project -&gt; Properties
 * in the top left corner, set Configuration to 'Release'
@@ -67,7 +69,8 @@
         * set Precompiled Header to 'Create'
         * set Precompiled Header File to 'otpch.h'
         * press Ok
-* Compilation
+
+4. Compilation
 
 * in the toolbar (top center) change configuration from 'Debug' to 'Release'
 * click Build -&gt; Build Solution
