@@ -32,7 +32,7 @@
     * C/C++
         * General
             * click Additional Include Directories, drop down button shall appear, click on it, and in new window add following directories:
-                * libraries\incoost
+                * libraries\inc\boost
                 * libraries\inc\libiconv
                 * libraries\inc\libxml
                 * libraries\inc\lua
@@ -54,6 +54,7 @@
     * Linker
         * General
             * Additional Library Directories, click dropdown button, edit and add:
+                * libraries\lib
         * Input
             * Additional Dependencies, click dropdown button, edit and add:
                 * libmysql.lib
