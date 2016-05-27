@@ -18,7 +18,7 @@
 
 2. Adding files
 
-* go to 'Location\Name\Solution name' of your project _(D:\projects\server\server)_, and copy there all content of [trunk/src/][1]
+* go to 'Location\Name\Solution name' of your project _(D:\projects\server\server)_, and copy there all content of `source` folder
 * in Solution Explorer right click on Header Files -&gt; Add -&gt; Existing item..., right click on Sort by -&gt; Type, select all header files (.h extension), don't forget about the msvc.h and workarounds.h (from 'compiler' folder)
 * in Solution Explorer right click on Source Files -&gt; Add -&gt; Existing Item..., select all source files (.cpp extension)
 
