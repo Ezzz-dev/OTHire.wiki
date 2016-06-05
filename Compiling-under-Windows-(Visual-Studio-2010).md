@@ -63,7 +63,7 @@
                 * sqlite3.lib
                 * dbghelp.lib
 * we are done here, press Ok
-* in Solution Explorer -&gt; Source Files, right click on optch.cpp -&gt; Properties
+* in Solution Explorer -&gt; Source Files, right click on otpch.cpp -&gt; Properties
     * make sure Configuration (top left) is 'Release'
     * go to Configuration Properties -&gt; C/C++ -&gt; Precompiled Headers
         * set Precompiled Header to 'Create'
