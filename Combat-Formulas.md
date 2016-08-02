@@ -63,6 +63,3 @@ Exemples:
         c 303
         d 368
 
-Melee/Distance maximum damage (attackValue * attackSkill * 0.075 + level * 0.3) / combatFactor Source
-
-
