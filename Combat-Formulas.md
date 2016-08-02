@@ -17,7 +17,7 @@ It's a value subtracted from total damage, first one to be applied, if it reduce
 
 It's a value subtracted from total damage after armor is applied, if a hit is reduced to 0 because of it there is a puff animation. It's a random value between 0 to the maximum block value defined by the formula. Where `defenseSkill` is the player shielding skill, `defenseValue` is the shield item defense value, and `defenseFactor` is the combat factor multiplier.
 
-####Distance Hit Chance
+####Distance hit chance
 [source](https://github.com/TwistedScorpio/OTHire/blob/b52e97938d28e0efdd7b2ddddd21725fa2c9b864/source/weapons.cpp#L883)
 
 Distance weapons chance to hit will depends on the weapon, players skill and also distance from monsters. While at melee range it's the lowest, with 1sqm difference it's the best, and slowly decreases as the target get distance. 
