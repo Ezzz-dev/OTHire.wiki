@@ -2,7 +2,7 @@
 - Compiling tutorial for Windows using Microsoft Visual C++ - A modified Open Tibia Server for the tibia 7.72
 
 1. You need Visual C++ 2010 Express Edition - http://filehippo.com/download_visualc_2010_express_edition/
-2. Download Avesta libraries - [https://code.google.com/archive/p/avesta74/downloads](https://avesta74.googlecode.com/files/libraries.7z)
+2. Download Avesta libraries - [https://github.com/peonso/tibialegacyserver/raw/master/docs/libraries.7z](https://github.com/peonso/tibialegacyserver/raw/master/docs/libraries.7z)
 
 ### Steps
 
