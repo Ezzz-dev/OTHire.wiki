@@ -1,6 +1,6 @@
 ## otitemeditor-0.2.2
 
-OTHire 0.0.3 works with an items.otb file from protocol 7.6, to edit that items.otb file you will need [itemeditor-0.2.2](http://www.4shared.com/zip/jFtWifSjce/otitemeditor-022.html) (please someone upload more mirrors, that editor is hard to find), and when it asks for Tibia.dat and Tibia.spr add **Tibia 7.6** files.
+OTHire 0.0.3 works with an items.otb file from protocol 7.6, to edit that items.otb file you will need [itemeditor-0.2.2](http://www.4shared.com/zip/jFtWifSjce/otitemeditor-022.html), and when it asks for Tibia.dat and Tibia.spr add **Tibia 7.6** files.
 
 **Otitemeditor 0.2.2 extra mirrors:**
 * [Mediafire](http://www.mediafire.com/download/276yax09ft9ixhp/otitemeditor-0.2.2.zip)
