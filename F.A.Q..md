@@ -12,7 +12,7 @@ Check this comment -> https://github.com/TwistedScorpio/OTHire/issues/68#issueco
 
 ### #4 How to sell/buy items at NPC if they share part of the name?
 
-If you need a NPC to negotiate, exemple, *arrow* and *burst arrow*. You need the generic one to go after the specific one in the npc list.
+If you need a NPC to negotiate, exemple, *arrow* and *burst arrow*. You need the **generic** one to go **after** the **specific** one in the npc list.
 
 	shopModule:addSellableItem({'hand axe'}, 2380, 4)
 	shopModule:addSellableItem({'axe'}, 2386, 7)
