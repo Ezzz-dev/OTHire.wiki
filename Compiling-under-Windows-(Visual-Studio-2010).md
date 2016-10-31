@@ -54,6 +54,7 @@
         * General
             * Additional Library Directories, click dropdown button, edit and add:
                 * libraries\lib
+                * **(entire path as in D:\otserv\projects\libraries\lib, as exemple)**
         * Input
             * Additional Dependencies, click dropdown button, edit and add:
                 * libmysql.lib
