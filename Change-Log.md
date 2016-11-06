@@ -1,6 +1,6 @@
 # Changelog
 
-#### 0.0.3 - ongoing
+#### 0.0.3 - Nov 2016
 
 	- Healing and attacking spells shares exhaust
 	- Players block ranged physical attacks from monsters with shield
