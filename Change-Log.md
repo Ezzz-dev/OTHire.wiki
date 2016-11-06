@@ -1,5 +1,9 @@
 # Changelog
 
+#### 1.0 - on going 
+
+	- nothing
+
 #### 0.0.3 - Nov 2016
 
 	- Healing and attacking spells shares exhaust
