@@ -2,7 +2,7 @@
 
 #### 1.0 - on going 
 
-	- nothing
+	- Set maximum number of packages the client can send through config.lua
 
 #### 0.0.3 - Nov 2016
 
