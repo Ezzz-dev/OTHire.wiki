@@ -3,6 +3,9 @@
 #### 1.0 - on going 
 
 	- Set maximum number of packages the client can send through config.lua
+	- Traps does no damage at protection zone
+	- Fix a bug with shielding
+	- Minor script/code fixes
 
 #### 0.0.3 - Nov 2016
 
