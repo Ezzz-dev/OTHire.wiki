@@ -4,6 +4,7 @@
 
 	- Set maximum number of packages the client can send through config.lua
 	- Traps does no damage at protection zone
+	- Fixed a bug with area spells not dealing the same damage to all targets
 	- Fixed a bug with shielding skill being buffed
 	- Fixed a bug with runes having delay to remove paralysis
 	- Minor script/code fixes
