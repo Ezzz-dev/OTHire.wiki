@@ -3,10 +3,12 @@
 #### 1.0 - on going 
 
 	- Set maximum number of packages the client can send through config.lua
+	- Added missing items to items.xml
 	- Traps does no damage at protection zone
 	- Fixed a bug with area spells not dealing the same damage to all targets
 	- Fixed a bug with shielding skill being buffed
 	- Fixed a bug with runes having delay to remove paralysis
+	- Fixed a bug with NPCs moving weirdly
 	- Minor script/code fixes
 
 #### 0.0.3 - Nov 2016
