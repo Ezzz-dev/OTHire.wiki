@@ -2,14 +2,23 @@
 
 #### 1.0 - on going 
 
+	- Tons of improvements on monsters behavior
+	- Real formulas from leaked server for most spells
 	- Set maximum number of packages the client can send through config.lua
 	- Added missing items to items.xml
 	- Traps does no damage at protection zone
+	- Fixed speedhack
+	- Fixed a bug with extraMeleeAttack not respecting 2s interval
+	- Fixed a bug with not being able to rope things through sewer grate
+	- Fixed a bug with not being able to convince other players summon
 	- Fixed a bug with area spells not dealing the same damage to all targets
 	- Fixed a bug with shielding skill being buffed
 	- Fixed a bug with runes having delay to remove paralysis
 	- Fixed a bug with NPCs moving weirdly
-	- Minor script/code fixes
+	- Fixed a bug with items with charges displaying armor zero
+	- Fixed a bug with not being able to set stairhop_exhausted to 0
+	- Fixed a bug with monsters double hitting
+	- Minor script/code/data fixes
 
 #### 0.0.3 - Nov 2016
 
