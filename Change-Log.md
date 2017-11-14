@@ -3,6 +3,8 @@
 #### 1.0 - on going 
 
 	- Tons of improvements on monsters behavior
+		- Monsters path finding algorithms while fleeing and trying to reach ideal range distance mimicking real Tibia
+		- Monsters change target for the player that obstacle it's path
 	- Real formulas from leaked server for most spells
 	- Set maximum number of packages the client can send through config.lua
 	- Added missing items to items.xml
