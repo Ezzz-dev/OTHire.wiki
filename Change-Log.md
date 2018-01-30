@@ -20,6 +20,8 @@
 	- Fixed a bug with items with charges displaying armor zero
 	- Fixed a bug with not being able to set stairhop_exhausted to 0
 	- Fixed a bug with monsters double hitting
+	- Fixed a bug with auto-stack
+	- Fixed a bug with rooked characters keeping storages
 	- Minor script/code/data fixes
 
 #### 0.0.3 - Nov 2016
