@@ -5,6 +5,7 @@
 	- Improvements on monsters behavior
 		|- Monsters pathfinding algorithms while fleeing and trying to reach ideal range distance mimicking real Tibia
 		|- Monsters change target for the player that obstacle it's path
+		|- Monsters cast spells based on current and ideal distance from target
 	- Real formulas from leaked server for most spells
 	- More accurate shield formula and correct values for monsters
 	- Set maximum number of packages the client can send through config.lua
