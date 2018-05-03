@@ -6,22 +6,27 @@
 		|- Monsters pathfinding algorithms while fleeing and trying to reach ideal range distance mimicking real Tibia
 		|- Monsters change target for the player that obstacle it's path
 	- Real formulas from leaked server for most spells
+	- More accurate shield formula and correct values for monsters
 	- Set maximum number of packages the client can send through config.lua
+	- Added parcel block option at config.lua
 	- Added missing items to items.xml
 	- Traps does no damage at protection zone
 	- Fixed speedhack
-	- Fixed a bug with extraMeleeAttack not respecting 2s interval
-	- Fixed a bug with not being able to rope things through sewer grate
-	- Fixed a bug with not being able to convince other players summon
-	- Fixed a bug with area spells not dealing the same damage to all targets
-	- Fixed a bug with shielding skill being buffed
-	- Fixed a bug with runes having delay to remove paralysis
-	- Fixed a bug with NPCs moving weirdly
-	- Fixed a bug with items with charges displaying armor zero
-	- Fixed a bug with not being able to set stairhop_exhausted to 0
-	- Fixed a bug with monsters double hitting
-	- Fixed a bug with auto-stack
-	- Fixed a bug with rooked characters keeping storages
+	- Fixed a bug regarding extraMeleeAttack not respecting 2s interval
+	- Fixed a bug regarding not being able to rope things through sewer grate
+	- Fixed a bug regarding not being able to convince other players summon
+	- Fixed a bug regarding area spells not dealing the same damage to all targets
+	- Fixed a bug regarding shielding skill being buffed
+	- Fixed a bug regarding runes having delay to remove paralysis
+	- Fixed a bug regarding NPCs moving weirdly
+	- Fixed a bug regarding items with charges displaying armor zero
+	- Fixed a bug regarding not being able to set stairhop_exhausted to 0
+	- Fixed a bug regarding monsters double hitting
+	- Fixed a bug regarding auto-stack
+	- Fixed a bug regarding rooked characters keeping storages
+	- Fixed a bug regarding Non-PvP server type
+	- Fixed a bug regarding distance attacks not hitting targets on the same sqm
+	- Fixed a bug regarding throwing corpses at water
 	- Minor script/code/data fixes
 
 #### 0.0.3 - Nov 2016
