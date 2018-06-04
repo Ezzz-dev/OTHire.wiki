@@ -9,6 +9,7 @@
 	- More accurate shield formula and correct values for monsters
 	- Real formulas from leaked server for most spells
 	- Added parcel block option at config.lua
+	- Quotes for spells not needed anymore
 	- Set maximum number of packages the client can send through config.lua
 	- Added missing items to items.xml
 	- Traps does no damage at protection zone
