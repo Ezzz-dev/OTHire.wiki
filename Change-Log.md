@@ -29,6 +29,7 @@
 	- Fixed a bug regarding Non-PvP server type
 	- Fixed a bug regarding distance attacks not hitting targets on the same sqm
 	- Fixed a bug regarding throwing corpses at water
+	- Fixed a bug regarding crashing the server with self party invite through otclient
 	- Minor script/code/data fixes
 
 #### 0.0.3 - Nov 2016
