@@ -10,6 +10,7 @@
 	- Real formulas from leaked server for most spells
 	- Added parcel block option at config.lua
 	- Quotes for spells not needed anymore
+	- NPCs can now tell long stories
 	- Set maximum number of packages the client can send through config.lua
 	- Added missing items to items.xml
 	- Traps does no damage at protection zone
@@ -30,6 +31,7 @@
 	- Fixed a bug regarding distance attacks not hitting targets on the same sqm
 	- Fixed a bug regarding throwing corpses at water
 	- Fixed a bug regarding crashing the server with self party invite through otclient
+	- Fixed a bug regarding certain corpses not being fluidSources
 	- Minor script/code/data fixes
 
 #### 0.0.3 - Nov 2016
