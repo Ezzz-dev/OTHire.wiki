@@ -25,3 +25,7 @@ Now lets build:
 ``make``
 
 You can add ``-j X`` to ```make`` and replace X with the number of cores + 1 that you have. This will speed up the build substantially. 
+
+**A small shorcut to compile & run server** (_you need to be at server folder_): 
+
+``cd source && sh autogen.sh && ./configure --enable-mysql --enable-server-diag && make -j $(nproc) && mv otserv ../ && cd .. && ./otserv``
