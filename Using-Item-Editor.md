@@ -13,5 +13,4 @@ OTHire 0.0.3 works with an items.otb file from protocol 7.6, to edit that items.
 ## ItemEditor fork
 
 from @danilopucci https://github.com/danilopucci/ItemEditor
-
->>> I did fork ItemEditor from ottools adding compatibillity to older versions of items.otb. I really don't know about the alwaysOnTopOrder because I never used it too much, but it has all the features from last version of ottools
+> I did fork ItemEditor from ottools adding compatibillity to older versions of items.otb. I really don't know about the alwaysOnTopOrder because I never used it too much, but it has all the features from last version of ottools
