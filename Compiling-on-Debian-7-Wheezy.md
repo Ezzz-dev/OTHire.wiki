@@ -6,7 +6,7 @@ Start by getting your dependencies:
 
 Then lets clone this repository:
 
-``git clone https://github.com/TwistedScorpio/OTHire``
+``git clone https://github.com/Ezzz-dev/OTHire``
 
 Now go to the source location:
 
