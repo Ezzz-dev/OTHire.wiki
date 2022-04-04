@@ -10,7 +10,7 @@ Then lets clone this repository:
 
 Now go to the source location:
 
-``cd source``
+``cd OTHire/source``
 
 Lets generate out build files:
 
