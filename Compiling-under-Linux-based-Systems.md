@@ -19,7 +19,7 @@ sudo apt-get install libboost-all-dev libgmp3-dev liblua5.1-dev libxml2-dev
 
 ## Downloading the sources
 ```sh
-git clone git://github.com/opentibia/server.git
+git clone git://github.com/Ezzz-dev/OTHire.git
 cd server
 ```
 
