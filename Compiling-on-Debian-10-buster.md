@@ -20,4 +20,4 @@ sed -i 's/Connection::read_timeout/30/g' connection.cpp
 sed -i 's/Connection::write_timeout/30/g' connection.cpp
 make
 ```
-
+If make completed without error, you will see "otserv" in the source folder.
